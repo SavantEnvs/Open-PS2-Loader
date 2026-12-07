@@ -1,0 +1,10 @@
+project: savantenvs/Open-PS2-Loader
+target: fuzz_isofs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_isofs/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_isofs
+    libfuzzer: true
+    timeout: 5
+    max_length: 65536

@@ -1,0 +1,4 @@
+
+VER = 1.00
+  BOOT2   =   cdrom0:\SCES_500.00;1  
+VMODE = PAL

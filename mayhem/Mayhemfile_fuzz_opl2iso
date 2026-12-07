@@ -1,0 +1,9 @@
+project: savantenvs/Open-PS2-Loader
+target: fuzz_opl2iso
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_opl2iso/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_opl2iso
+    libfuzzer: true
+    timeout: 5

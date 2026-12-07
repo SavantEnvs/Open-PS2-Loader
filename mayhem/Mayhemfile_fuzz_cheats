@@ -1,0 +1,9 @@
+project: savantenvs/Open-PS2-Loader
+target: fuzz_cheats
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cheats/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cheats
+    libfuzzer: true
+    timeout: 5
